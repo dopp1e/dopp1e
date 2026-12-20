@@ -12,8 +12,8 @@
 
 ### 📊 Most Used Languages
 
-<sub>Based on 2.16 Mb of code</sub><br/>
-<sup>in 1515 files across 789 commits.</sup>
+<sub>Based on 2.14 Mb of code</sub><br/>
+<sup>in 1510 files across 784 commits.</sup>
 
 <pre>
 🟦 Python      6.46k lines  227.0 kb  27.75%
@@ -32,7 +32,7 @@
 </details>
 
 _<sub>Data acquired using [metrics][metrics_url] (v3.34.0-beta).</sub>_<br/>
-_<sup>Last update on 18 Dec 2026, 04:27:45 GMT.</sup>_
+_<sup>Last update on 20 Dec 2026, 04:02:58 GMT.</sup>_
 
 ### 🛠 Currently Working On
 
